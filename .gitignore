@@ -1,0 +1,9 @@
+# Mac OS 
+.DS_Store
+Thumbs.db
+
+# Project related stuff
+images/
+*.txt
+*.docx
+*.png
